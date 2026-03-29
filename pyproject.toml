@@ -1,0 +1,9 @@
+[project]
+name = "retracepy"
+version = "0.1.0"
+description = "CLI wrapper around retrace for deobfuscating text files"
+requires-python = ">=3.12"
+dependencies = [
+	"click>=8.1.7,<9",
+]
+
